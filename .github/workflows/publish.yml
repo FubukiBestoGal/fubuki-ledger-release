@@ -1,0 +1,40 @@
+name: Publish release
+# Pushing a new build into release/ publishes it as a GitHub Release.
+# Fubuki Ledger checks releases/latest/download/latest.json for updates.
+on:
+  push:
+    branches: [main]
+    paths: ['release/latest.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify checksum and publish
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VERSION=$(jq -r .version release/latest.json)
+          EXPECTED=$(jq -r .sha256 release/latest.json | tr a-f A-F)
+          ACTUAL=$(sha256sum release/FubukiLedger.exe | cut -d' ' -f1 | tr a-f A-F)
+          if [ "$EXPECTED" != "$ACTUAL" ]; then echo "Checksum mismatch: $EXPECTED vs $ACTUAL"; exit 1; fi
+          NOTES=$(jq -r .notes release/latest.json)
+          if gh release view "v$VERSION" >/dev/null 2>&1; then
+            gh release upload "v$VERSION" release/FubukiLedger.exe release/latest.json --clobber
+          else
+            gh release create "v$VERSION" release/FubukiLedger.exe release/latest.json \
+              --title "Fubuki Ledger $VERSION" --notes "$NOTES" --latest
+          fi
+      - name: Keep only the newest 3 releases (work-in-progress builds)
+        # Same pre-launch rule as Fubuki Driver Updater. Delete .github/prune-releases at the official 1.0 to keep every release.
+        if: hashFiles('.github/prune-releases') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release list -L 100 --json tagName,createdAt -q 'sort_by(.createdAt) | reverse | .[3:] | .[].tagName' |
+          while read -r tag; do
+            gh release delete "$tag" --yes --cleanup-tag && echo "Deleted $tag"
+          done

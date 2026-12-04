@@ -1,7 +1,7 @@
 {
-  "version": "0.2.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.2.2/FubukiLedger.exe",
-  "sha256": "381D2464674F842133C8AB978333FC754FB38328CDCB534B8FE8FCF0C129BA6C",
-  "notes": "Fix: the app now reopens properly after an update.\n(Updating from 0.2.1 may still show a 'Failed to load Python DLL' box once \u2014 click OK and open the app; that's the last time.)",
+  "version": "0.2.3",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.2.3/FubukiLedger.exe",
+  "sha256": "885B8626DF02CBA4A8676C00835ADDBAE2D1E936EB217506EBF705D44E076CCB",
+  "notes": "Automatic syncing + smarter Patreon.\n\u2022 Connect your bank, PayPal, Cash App and X Money with Plaid (Accounts \u2192 Account sync) \u2014 they sync when the app opens and every few hours\n\u2022 Patreon payouts count as income on their own; import the Patreon earnings CSV anytime to switch to gross + fees\n\u2022 'Partner funds' switch on each account to keep a partner's account out of your taxes",
   "released": "2026-12-04"
 }

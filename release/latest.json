@@ -1,0 +1,7 @@
+{
+  "version": "0.2.1",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.2.1/FubukiLedger.exe",
+  "sha256": "728B784E661E380F4C019700E4546746A0867E234DDE25A72A25AB697412AE05",
+  "notes": "Privacy update.\n\u2022 The app no longer contains any personal details \u2014 your name, state and accounts are saved only on your PC\n\u2022 Existing ledgers keep all their data; you'll confirm your name and state once\n\u2022 Tax tips follow the state you pick; business name on the printable summary\n\u2022 Fixed the tax-year dropdown arrow",
+  "released": "2026-12-04"
+}

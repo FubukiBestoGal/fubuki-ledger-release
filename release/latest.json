@@ -1,7 +1,7 @@
 {
-  "version": "0.5.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.5.2/FubukiLedger.exe",
-  "sha256": "9F2643508342188E038AC1BD5CE42315FA6E08B91419CB59CA87E419B4ED53AA",
-  "notes": "0.5.2",
+  "version": "0.5.3",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.5.3/FubukiLedger.exe",
+  "sha256": "98431C24EFD3B1D493D411C579F9DCC0DC899E49FF1580D39BE2C02D5E20E926",
+  "notes": "0.5.3",
   "released": "2026-12-06"
 }

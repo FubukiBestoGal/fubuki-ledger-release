@@ -1,7 +1,7 @@
 {
-  "version": "0.3.3",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.3.3/FubukiLedger.exe",
-  "sha256": "173147F9F05C9A30D64C6C70EDDC31BD52DEE659165327A108AFF808D60CFBDC",
-  "notes": "Business gifts: a new expense category with a 'Gift for' field. The Tax summary groups gifts by person and applies the IRS limit of $25 per person per year automatically.",
+  "version": "0.3.4",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.3.4/FubukiLedger.exe",
+  "sha256": "8ABB10AF37E940969C3FEADD4BA455E90474D8411C409B9D867913D2F8D57AE5",
+  "notes": "Your saved sorting rules are applied automatically after this update.",
   "released": "2026-12-05"
 }

@@ -1,7 +1,7 @@
 {
-  "version": "0.2.5",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.2.5/FubukiLedger.exe",
-  "sha256": "6FC82C3BD4DF55C1EA8B29424A1E6563158D8176FB7C48EC9FE6D442304BD85A",
-  "notes": "After an update, transactions you haven't confirmed yet are re-sorted once with the latest rules, so improvements apply to what you've already synced. Anything you've confirmed is never changed.",
+  "version": "0.3.0",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.3.0/FubukiLedger.exe",
+  "sha256": "C326E830AAC5A43C73EAE9589C85BD60C3AA4D6047E8CCE61215A5E045CEA6B3",
+  "notes": "Smart auto-sorting.\n\u2022 Obvious transactions sort themselves (food, pharmacy, utilities, interest, tax payments, transfers between your accounts) \u2014 shown as 'auto-sorted' so you can still review them\n\u2022 Smarter transfer matching: no more false pairs or stolen matches\n\u2022 Purchases paid through a payment app from your bank aren't counted twice\n\u2022 Import your own rules from a file (Categories \u2192 Import rules file)",
   "released": "2026-12-05"
 }

@@ -1,7 +1,7 @@
 {
-  "version": "0.3.5",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.3.5/FubukiLedger.exe",
-  "sha256": "B471063194214AA984D317F11347B26B737ABC59601F2F4B18C9B6F4CC4AAB69",
-  "notes": "PayPal transactions can be put on hold until all your PayPal accounts are connected \u2014 they won't count toward income or expenses until then.",
+  "version": "0.3.6",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.3.6/FubukiLedger.exe",
+  "sha256": "AC71F6C687B17D8B0C2F3E02DE33D0AF9EEB975D1D61257DC72ABEFCFECB3E25",
+  "notes": "Important fix: sorting rules now only apply to money moving the same way (in or out) as the transaction they were made from, and overly broad rules are removed. Your existing rules are repaired automatically \u2014 this restores Patreon income that a gifts rule had swallowed.",
   "released": "2026-12-05"
 }

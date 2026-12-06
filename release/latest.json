@@ -1,7 +1,7 @@
 {
-  "version": "0.2.4",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.2.4/FubukiLedger.exe",
-  "sha256": "A6A0AF1E5F0DDAD0E72B5CBD8D4331B318FF75E1C22C76AC04CDD9E77F092BA3",
-  "notes": "Cleaner money tracking.\n\u2022 Transfers between your accounts pair up even with transfer fees or slow transfers \u2014 nothing counted twice\n\u2022 Money from payment apps you haven't connected is suggested as new income; money sent to them leaves your books\n\u2022 Each account has its own colour, plus account filters on To sort and Transactions\n\u2022 Transfers show where the money went",
+  "version": "0.2.5",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.2.5/FubukiLedger.exe",
+  "sha256": "6FC82C3BD4DF55C1EA8B29424A1E6563158D8176FB7C48EC9FE6D442304BD85A",
+  "notes": "After an update, transactions you haven't confirmed yet are re-sorted once with the latest rules, so improvements apply to what you've already synced. Anything you've confirmed is never changed.",
   "released": "2026-12-05"
 }

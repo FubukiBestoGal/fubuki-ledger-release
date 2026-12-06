@@ -1,7 +1,7 @@
 {
-  "version": "0.3.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.3.2/FubukiLedger.exe",
-  "sha256": "AA90D7544F2D7EA9FE91F94B225FB6CC0031076D9B6FC3963E1F64662C3AC266",
-  "notes": "Fix: confirming with 'Always sort this vendor this way' (and adding rules or importing files) now re-runs the full sorting, so transfers and payment-app matches stay correct.",
+  "version": "0.3.3",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.3.3/FubukiLedger.exe",
+  "sha256": "173147F9F05C9A30D64C6C70EDDC31BD52DEE659165327A108AFF808D60CFBDC",
+  "notes": "Business gifts: a new expense category with a 'Gift for' field. The Tax summary groups gifts by person and applies the IRS limit of $25 per person per year automatically.",
   "released": "2026-12-05"
 }

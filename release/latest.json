@@ -1,7 +1,7 @@
 {
-  "version": "0.3.6",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.3.6/FubukiLedger.exe",
-  "sha256": "AC71F6C687B17D8B0C2F3E02DE33D0AF9EEB975D1D61257DC72ABEFCFECB3E25",
-  "notes": "Important fix: sorting rules now only apply to money moving the same way (in or out) as the transaction they were made from, and overly broad rules are removed. Your existing rules are repaired automatically \u2014 this restores Patreon income that a gifts rule had swallowed.",
+  "version": "0.3.7",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.3.7/FubukiLedger.exe",
+  "sha256": "D90495A6D42BC02CB411B9FCBBF8AF6C0CA3C83068691E371557214846774DA2",
+  "notes": "Small update for rules files and held payment-app transactions.",
   "released": "2026-12-05"
 }

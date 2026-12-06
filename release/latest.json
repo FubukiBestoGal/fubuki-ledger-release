@@ -1,7 +1,7 @@
 {
-  "version": "0.3.4",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.3.4/FubukiLedger.exe",
-  "sha256": "8ABB10AF37E940969C3FEADD4BA455E90474D8411C409B9D867913D2F8D57AE5",
-  "notes": "Your saved sorting rules are applied automatically after this update.",
+  "version": "0.3.5",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.3.5/FubukiLedger.exe",
+  "sha256": "B471063194214AA984D317F11347B26B737ABC59601F2F4B18C9B6F4CC4AAB69",
+  "notes": "PayPal transactions can be put on hold until all your PayPal accounts are connected \u2014 they won't count toward income or expenses until then.",
   "released": "2026-12-05"
 }

@@ -1,7 +1,7 @@
 {
-  "version": "0.3.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.3.1/FubukiLedger.exe",
-  "sha256": "ADFB4433E389755860946DEA132E8DAEFD69933746A0AEBFDD41F3BE108EBAF4",
-  "notes": "Small cleanup of the starter sorting rules. Includes everything from 0.3.0 (smart auto-sorting).",
+  "version": "0.3.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.3.2/FubukiLedger.exe",
+  "sha256": "AA90D7544F2D7EA9FE91F94B225FB6CC0031076D9B6FC3963E1F64662C3AC266",
+  "notes": "Fix: confirming with 'Always sort this vendor this way' (and adding rules or importing files) now re-runs the full sorting, so transfers and payment-app matches stay correct.",
   "released": "2026-12-05"
 }

@@ -1,7 +1,7 @@
 {
-  "version": "0.3.7",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.3.7/FubukiLedger.exe",
-  "sha256": "D90495A6D42BC02CB411B9FCBBF8AF6C0CA3C83068691E371557214846774DA2",
-  "notes": "Small update for rules files and held payment-app transactions.",
-  "released": "2026-12-05"
+  "version": "0.3.8",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.3.8/FubukiLedger.exe",
+  "sha256": "BF418E7F1DD8B05BB1EF8C31A7A6118D7ABF83EDB992C39915BB90C96D27D449",
+  "notes": "0.3.8",
+  "released": "2026-12-06"
 }

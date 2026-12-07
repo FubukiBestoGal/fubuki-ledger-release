@@ -1,7 +1,7 @@
 {
-  "version": "0.8.1",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.8.1/FubukiLedger.exe",
-  "sha256": "905999A8A56526D5859132786DE88226C4FD1734AB8DBD43EE0FF1645DB177B6",
-  "notes": "Debits grouped by kind of spending.",
+  "version": "0.8.2",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.8.2/FubukiLedger.exe",
+  "sha256": "2DD08AB99E5EF47A4301AA429CFF6E755F29DC0674A60CBA29943801E5C84EDA",
+  "notes": "Group tags for Debits and Credits.",
   "released": "2026-12-07"
 }

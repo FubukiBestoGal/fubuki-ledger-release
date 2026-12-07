@@ -1,7 +1,7 @@
 {
-  "version": "0.7.8",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.7.8/FubukiLedger.exe",
-  "sha256": "BDCC3EC70E8D44149C1218F4E7FB58ED09A82F57C6FA8AF970FF1B6B1491C81E",
-  "notes": "Credits: yearly totals for cashback and interest.",
+  "version": "0.7.9",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.7.9/FubukiLedger.exe",
+  "sha256": "600B07D6FFD26113CAAFF25438C94B4F87B436D728611C8F5A8B2CBB9B07BE2B",
+  "notes": "Credits: grouped other money in.",
   "released": "2026-12-07"
 }

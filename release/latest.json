@@ -1,7 +1,7 @@
 {
-  "version": "0.7.4",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.7.4/FubukiLedger.exe",
-  "sha256": "14F0B64BC0936E9A596673ED0F46741F85804C44B03BEA55B586E51A1ADBA632",
-  "notes": "New Income page.",
+  "version": "0.7.5",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.7.5/FubukiLedger.exe",
+  "sha256": "C3CAF7B9B873ABCFB96420FBD8BC399C5C062FC9AE505C7AA880FA7C8187CED3",
+  "notes": "Colour-coded money.",
   "released": "2026-12-07"
 }

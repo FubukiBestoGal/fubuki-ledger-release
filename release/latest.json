@@ -1,7 +1,7 @@
 {
-  "version": "0.8.12",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.8.12/FubukiLedger.exe",
-  "sha256": "13582651B128773F3515A680416CBC7DECD8B4C558CDEF1CD32854953B01B460",
-  "notes": "Budget counts all money available.",
+  "version": "0.8.13",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.8.13/FubukiLedger.exe",
+  "sha256": "6825448A5726F7F8A3E632C2C487C4E5BE745D3359DA01B9FBFDE4BD6A0FC32F",
+  "notes": "Fixed updates failing with a file-in-use error.",
   "released": "2026-12-08"
 }

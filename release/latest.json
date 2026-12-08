@@ -1,7 +1,7 @@
 {
-  "version": "0.8.4",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.8.4/FubukiLedger.exe",
-  "sha256": "F0792D0F41559C9F3F3AC3F7A43457E361B6E1E963C98F25132F15B2BB90CA6A",
-  "notes": "Restore archived accounts; PayPal from downloads only.",
+  "version": "0.8.5",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.8.5/FubukiLedger.exe",
+  "sha256": "8DCD571E6C14AC75DA7DAFF15FB33439B1DFC5EDD05E8156995701081C098DFC",
+  "notes": "Next tax payment card.",
   "released": "2026-12-07"
 }

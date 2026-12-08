@@ -1,7 +1,7 @@
 {
-  "version": "0.8.8",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.8.8/FubukiLedger.exe",
-  "sha256": "AD73BFF489D03894FF7291C21EA6B05DA07563D8A64865A4E1CE1604BED03D37",
-  "notes": "Renamed a Debits box.",
+  "version": "0.8.9",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.8.9/FubukiLedger.exe",
+  "sha256": "FE7FD2514AB1FDAF3320FBAAA89DEC3380BF2F8AE72B1E101C4F6487F0CF6409",
+  "notes": "Overview budget row.",
   "released": "2026-12-08"
 }

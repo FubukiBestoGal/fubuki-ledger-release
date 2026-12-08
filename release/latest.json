@@ -1,7 +1,7 @@
 {
-  "version": "0.8.2",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.8.2/FubukiLedger.exe",
-  "sha256": "2DD08AB99E5EF47A4301AA429CFF6E755F29DC0674A60CBA29943801E5C84EDA",
-  "notes": "Group tags for Debits and Credits.",
+  "version": "0.8.3",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.8.3/FubukiLedger.exe",
+  "sha256": "2B824A4ACAD00E0B703BBF2D7B2B2C1E9D375A23CB3BEDD91009D82CA374FCD0",
+  "notes": "Improved PayPal downloads.",
   "released": "2026-12-07"
 }

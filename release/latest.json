@@ -1,7 +1,7 @@
 {
-  "version": "0.8.3",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.8.3/FubukiLedger.exe",
-  "sha256": "2B824A4ACAD00E0B703BBF2D7B2B2C1E9D375A23CB3BEDD91009D82CA374FCD0",
-  "notes": "Improved PayPal downloads.",
+  "version": "0.8.4",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.8.4/FubukiLedger.exe",
+  "sha256": "F0792D0F41559C9F3F3AC3F7A43457E361B6E1E963C98F25132F15B2BB90CA6A",
+  "notes": "Restore archived accounts; PayPal from downloads only.",
   "released": "2026-12-07"
 }

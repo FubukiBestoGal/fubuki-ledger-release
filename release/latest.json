@@ -1,7 +1,7 @@
 {
-  "version": "0.8.5",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.8.5/FubukiLedger.exe",
-  "sha256": "8DCD571E6C14AC75DA7DAFF15FB33439B1DFC5EDD05E8156995701081C098DFC",
-  "notes": "Next tax payment card.",
-  "released": "2026-12-07"
+  "version": "0.8.6",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.8.6/FubukiLedger.exe",
+  "sha256": "C5DB90895DC9BBDDC0ADC99E39B9270DE193F1CE46401AA61CB346C3AEC875A3",
+  "notes": "Renamed a Credits box.",
+  "released": "2026-12-08"
 }

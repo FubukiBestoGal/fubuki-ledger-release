@@ -1,7 +1,7 @@
 {
-  "version": "0.8.10",
-  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.8.10/FubukiLedger.exe",
-  "sha256": "1D900C2D5EF169D2C57690462BE2B5231C79B31721FE97F51A4E88AEEBE8D234",
-  "notes": "Improved PayPal downloads.",
+  "version": "0.8.11",
+  "url": "https://github.com/FubukiBestoGal/fubuki-ledger-release/releases/download/v0.8.11/FubukiLedger.exe",
+  "sha256": "90D66781EBFCF502B4BB84CE4F8B60ED3E9755679023C2BAF5165D681ED168C3",
+  "notes": "Budget measured against take-home earnings.",
   "released": "2026-12-08"
 }
